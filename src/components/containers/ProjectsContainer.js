@@ -11,6 +11,18 @@ import pythonLogo from '../../images/python-logo.webp'
 import csharpLogo from '../../images/c-sharp-logo.webp'
 import unityLogo from '../../images/unity-logo.webp'
 
+const skillNames = {
+  [javaLogo]: 'Java',
+  [jsLogo]: 'JavaScript',
+  [nodeLogo]: 'Node.js',
+  [reactLogo]: 'React',
+  [htmlLogo]: 'HTML',
+  [cssLogo]: 'CSS',
+  [pythonLogo]: 'Python',
+  [csharpLogo]: 'C#',
+  [unityLogo]: 'Unity',
+}
+
 export default class ProjectsContainer extends Component {
   constructor(props) {
     super(props)
@@ -142,6 +154,7 @@ export default class ProjectsContainer extends Component {
                 link={project.link}
                 repoLink={project.repoLink}
                 skillImages={project.skillImages}
+                skillNames={skillNames}
                 description={project.description}
                 className={ index > 5 && this.state.showMore === false ? 'hidden' : 'project-component' }
               />
