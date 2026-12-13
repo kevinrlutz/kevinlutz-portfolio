@@ -6,6 +6,7 @@ import ContactContainer from './components/containers/ContactContainer';
 import ProjectsContainer from './components/containers/ProjectsContainer';
 import SkillsContainer from './components/containers/SkillsContainer';
 import StaggeredMenu from './components/StaggeredMenu';
+import BottomRubberBand from './components/BottomRubberBand';
 
 import React, { Component } from 'react'
 import { FaSun, FaMoon } from 'react-icons/fa';
@@ -89,19 +90,21 @@ export default class App extends Component {
             }
           />
         </div>
-        <AboutContainer/>
-        <div id="skills"></div>
-        <SectionTitle sectionName="My Skills" />
-        <SkillsContainer />
-        <div id="projects"></div>
-        <SectionTitle sectionName="Projects" />
-        <ProjectsContainer />
-        <div id='contact'></div>
-        <SectionTitle sectionName="Contact Me" />
-        <ContactContainer />
-        <footer className='App-footer'>
-          <FooterComponent />
-        </footer>
+        <BottomRubberBand>
+          <AboutContainer/>
+          <div id="skills"></div>
+          <SectionTitle sectionName="My Skills" />
+          <SkillsContainer />
+          <div id="projects"></div>
+          <SectionTitle sectionName="Projects" />
+          <ProjectsContainer />
+          <div id='contact'></div>
+          <SectionTitle sectionName="Contact Me" />
+          <ContactContainer />
+          <footer className='App-footer'>
+            <FooterComponent />
+          </footer>
+        </BottomRubberBand>
       </div>
     );
   }
