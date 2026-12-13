@@ -45,6 +45,13 @@ html, body {
    color: var(--body-color);
 }
 
+@media (prefers-reduced-motion: reduce) {
+  .rubber-band-content {
+    transform: none !important;
+    transition: none !important;
+  }
+}
+
 .staggered-menu-container {
   position: fixed;
   top: 0;
